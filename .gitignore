@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Results and temporary files
+*.pickle
+*_results.json
+*.dat_results.json
+*.appl.dat
+output.dat
+neos_out*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Solution outputs (optional - remove if you want to commit them)
+*_solution.txt
+
+# Backup directories
+bak/
+backup/
+old/
+res2/
+not_good_solutions/
+pdata/
